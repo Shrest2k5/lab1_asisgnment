@@ -1,0 +1,282 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Poppins, sans-serif;
+    background: #f3f5fc;
+    color: #2b2b2b;
+    overflow-x: hidden;
+}
+
+/* ============ HERO (GRADIENT HEADER) ============ */
+.hero {
+    padding: 60px 40px;
+    background: linear-gradient(135deg, #4a00e0, #8e2de2);
+    color: white;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    margin-bottom: 40px;
+}
+
+/* Flex layout for photo + text */
+.hero-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero-left h1 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.hero-left p {
+    font-size: 18px;
+    margin-top: 5px;
+    opacity: 0.9;
+}
+
+/* NAVBAR inside hero */
+.navbar {
+    margin-top: 20px;
+}
+
+.navbar a {
+    margin: 0 15px;
+    color: #ffeaff;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 3px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: white;
+}
+
+.navbar a.active::after,
+.navbar a:hover::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background: #ffffff;
+    bottom: -3px;
+    left: 0;
+    border-radius: 8px;
+}
+
+/* RIGHT-SIDE PHOTO IN HEADER */
+.hero-photo {
+    display: flex;
+    justify-content: center;
+}
+
+.resume-photo {
+    width: 170px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 4px solid white;
+    background: white;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.resume-photo:hover {
+    transform: scale(1.06);
+    box-shadow: 0 25px 55px rgba(0,0,0,0.3);
+}
+
+/* Responsive hero */
+@media (max-width: 750px) {
+    .hero-flex {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+}
+
+/* ============ SECTION TITLES ============ */
+.section-heading {
+    font-size: 28px;
+    margin: 20px 0 10px;
+    color: #4a00e0;
+    font-weight: 600;
+}
+
+/* ============ MAIN CONTAINER ============ */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* ============ CARDS (EDUCATION, PROJECTS) ============ */
+.card {
+    background: white;
+    padding: 22px;
+    margin-bottom: 22px;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.16);
+}
+
+.card h3 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Tag pill */
+.tag {
+    background: #4a00e0;
+    color: white;
+    padding: 6px 13px;
+    border-radius: 20px;
+    margin-top: 8px;
+    display: inline-block;
+    font-size: 13px;
+}
+
+/* Grid for Education cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 22px;
+}
+
+/* ============ SKILLS ============ */
+.skills span {
+    display: inline-block;
+    background: #8e2de2;
+    color: white;
+    padding: 10px 16px;
+    margin: 7px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.skills span:hover {
+    transform: scale(1.12);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* ============ BIODATA TABLE ============ */
+.bio-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.biodata-table {
+    width: 100%;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.biodata-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #eee;
+    font-size: 16px;
+}
+
+.label {
+    font-weight: 600;
+    width: 180px;
+    color: #4a00e0;
+}
+
+/* Bio page photo */
+.bio-photo {
+    width: 160px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 4px solid white;
+    background: white;
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.bio-photo:hover {
+    transform: scale(1.06);
+    box-shadow: 0 25px 55px rgba(0,0,0,0.3);
+}
+
+/* Mobile layout */
+@media (max-width: 650px) {
+    .bio-top {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* ============ SINGLE PHOTO (OPTIONAL) ============ */
+.single-photo {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.single-photo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+}
+
+/* ============ ANIMATIONS ============ */
+.fade-in {
+    animation: fade 1s ease forwards;
+    opacity: 0;
+}
+
+.fade-in-delay {
+    animation: fade 1.3s ease forwards;
+    opacity: 0;
+}
+
+.fade-in-delay-2 {
+    animation: fade 1.6s ease forwards;
+    opacity: 0;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.pop {
+    animation: pop 0.7s ease;
+}
+
+@keyframes pop {
+    from { transform: scale(.92); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #777;
+}
